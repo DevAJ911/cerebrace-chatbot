@@ -1,0 +1,20 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+env/
+venv/
+.env
+
+# VS Code settings
+.vscode/
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Model files
+*.pt
+*.onnx
+*.ckpt
+
